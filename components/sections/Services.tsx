@@ -1,29 +1,7 @@
 import Section from "@/components/ui/Section";
+import type { Service } from "@/types/contentful";
 
-const services = [
-  {
-    title: "Govt Solutions",
-    description:
-      "Digitization, workflow automation, and citizen-centric service platforms."
-  },
-  {
-    title: "IT & Software",
-    description:
-      "Scalable web systems, integrations, dashboards, and secure architecture."
-  },
-  {
-    title: "Media",
-    description:
-      "Strategic communication, creative production, and public messaging systems."
-  },
-  {
-    title: "Consultancy",
-    description:
-      "Advisory support for policy execution, procurement, and modernization programs."
-  }
-];
-
-export default function Services() {
+export default function Services({ services }: { services: Service[] }) {
   return (
     <Section className="bg-white/60 dark:bg-slate-950/30">
       <div id="services">
@@ -31,7 +9,7 @@ export default function Services() {
         <div className="mt-12 grid gap-8 md:grid-cols-4">
           {services.map((service) => (
             <article
-              key={service.title}
+              key={service.id}
               className="rounded-2xl bg-white p-6 shadow transition hover:-translate-y-1 hover:shadow-xl dark:bg-gray-900"
             >
               <h3 className="font-heading text-h3">{service.title}</h3>

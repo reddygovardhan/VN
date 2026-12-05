@@ -11,6 +11,14 @@ npm run dev
 
 Open `http://localhost:3000`.
 
+## Environment Variables
+
+Copy `.env.example` to `.env.local` and set:
+
+- `CONTENTFUL_SPACE_ID`
+- `CONTENTFUL_ENVIRONMENT` (default: `master`)
+- `CONTENTFUL_ACCESS_TOKEN` (Content Delivery API token)
+
 ## Included Homepage Sections
 
 1. Sticky header with dark mode toggle and proposal CTA
@@ -33,11 +41,15 @@ Open `http://localhost:3000`.
 - Section spacing: `py-24`
 - Card radius: `rounded-2xl`
 
-## Suggested CMS Content Types
+## Contentful Integration
 
-1. Services: `title`, `description`, `icon`, `category`
-2. Projects: `title`, `category`, `client`, `description`, `images`, `technologies`, `results`
-3. Clients: `name`, `logo`, `type`
-4. Testimonials: `name`, `designation`, `content`, `photo`
-5. Blog: `title`, `slug`, `content`, `image`, `date`
-6. Company Info: `stats`, `aboutText`, `contactDetails`
+CMS fetchers are implemented in `lib/cms.ts` and used in `app/page.tsx`.
+
+### Content Types (Contentful IDs)
+
+1. `services`: `title`, `description`, `icon`, `category`
+2. `projects`: `title`, `slug`, `category`, `client`, `description`, `image`
+3. `clients`: `name`, `logo`, `type`
+4. `testimonials`: `name`, `designation`, `company`, `content`, `photo`
+
+Typed models are in `types/contentful.ts`.

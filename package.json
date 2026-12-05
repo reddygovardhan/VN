@@ -1,6 +1,7 @@
 {
   "name": "vnc-corporate-site",
   "version": "1.0.0",
+  "author": "Govardhan Reddy",
   "private": true,
   "scripts": {
     "dev": "next dev",
