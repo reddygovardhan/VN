@@ -19,7 +19,7 @@ export default function PortfolioPreview({ projects }: { projects: Project[] }) 
               <div className="p-6">
                 <h3 className="font-heading text-h3">{item.title}</h3>
                 <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.category}</p>
-                <a href="#" className="mt-4 inline-block text-sm font-semibold text-brand-primary dark:text-brand-cyan">
+                <a href="/portfolio" className="mt-4 inline-block text-sm font-semibold text-brand-primary dark:text-brand-cyan">
                   View Case
                 </a>
               </div>

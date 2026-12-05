@@ -5,8 +5,12 @@ export default function GovernmentHighlight() {
   return (
     <Section>
       <div id="projects" className="grid items-center gap-10 md:grid-cols-2">
-        <div className="h-[320px] rounded-3xl bg-[linear-gradient(140deg,#0B3CFF,#00D4FF)] p-6 shadow-xl">
-          <div className="h-full rounded-2xl border border-white/30 bg-black/15" />
+        <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl dark:border-slate-700 dark:bg-brand-darkCard">
+          <img
+            src="/images/project-citizen-desk.jpg"
+            alt="Integrated government citizen service platform"
+            className="h-[260px] w-full object-cover sm:h-[320px]"
+          />
         </div>
 
         <div>
@@ -16,7 +20,7 @@ export default function GovernmentHighlight() {
             measurable reductions in process turnaround and higher departmental visibility.
           </p>
           <div className="mt-7">
-            <Button href="#portfolio">View Project Cases</Button>
+            <Button href="/projects">View Project Cases</Button>
           </div>
         </div>
       </div>

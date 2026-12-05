@@ -11,7 +11,7 @@ export default function Section({
   containerClassName?: string;
 } & React.HTMLAttributes<HTMLElement>) {
   return (
-    <section className={`px-6 py-24 ${className}`} {...rest}>
+    <section className={`px-4 py-16 sm:px-6 md:py-24 ${className}`} {...rest}>
       <Container className={containerClassName}>{children}</Container>
     </section>
   );

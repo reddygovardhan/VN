@@ -6,7 +6,7 @@ export default function Services({ services }: { services: Service[] }) {
     <Section className="bg-white/60 dark:bg-slate-950/30">
       <div id="services">
         <h2 className="text-center font-heading text-3xl md:text-h2">Our Services</h2>
-        <div className="mt-12 grid gap-8 md:grid-cols-4">
+        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => (
             <article
               key={service.id}

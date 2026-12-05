@@ -17,7 +17,7 @@ export default function AboutSnapshot() {
             to build measurable outcomes for government agencies and enterprise clients.
           </p>
         </div>
-        <div className="grid grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-6">
           {stats.map((item) => (
             <div
               key={item.label}

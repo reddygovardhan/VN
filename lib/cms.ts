@@ -63,17 +63,20 @@ export const fallbackProjects: Project[] = [
   {
     id: "project-1",
     title: "Smart Citizen Desk",
-    category: "Government Platform"
+    category: "Government Platform",
+    imageUrl: "/images/project-citizen-desk.jpg"
   },
   {
     id: "project-2",
     title: "Integrated ERP Suite",
-    category: "Enterprise Software"
+    category: "Enterprise Software",
+    imageUrl: "/images/project-erp-suite.jpg"
   },
   {
     id: "project-3",
     title: "Campaign Operations Hub",
-    category: "Media & Analytics"
+    category: "Media & Analytics",
+    imageUrl: "/images/project-media-hub.jpg"
   }
 ];
 

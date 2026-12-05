@@ -13,10 +13,10 @@ export default function CTABanner() {
           Discuss your requirements with our consulting and engineering teams.
         </p>
         <div className="mt-8 flex flex-wrap gap-4">
-          <Button href="#contact" variant="light">
+          <Button href="/contact" variant="light">
             Contact
           </Button>
-          <Button href="#contact" variant="ghost">
+          <Button href="/contact" variant="ghost">
             Request Proposal
           </Button>
         </div>
