@@ -41,7 +41,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-brand-darkBg/90">
-      <Container className="flex h-20 items-center justify-between px-4 lg:px-2">
+      <Container className="flex min-h-[84px] items-center justify-between px-4 py-2 lg:px-2">
         <Link
           href="/"
           className="flex shrink-0 items-center dark:rounded-xl dark:bg-white/95 dark:px-2.5 dark:py-1"
@@ -50,7 +50,7 @@ export default function Header() {
           <img
             src="/images/vn-logo-new.png"
             alt="Vijaya Nainika Consulting Private Limited"
-            className="h-9 w-auto sm:h-11"
+            className="h-16 w-auto"
           />
         </Link>
 

@@ -43,7 +43,7 @@ export default function Footer() {
           <img
             src="/images/vn-logo-new.png"
             alt="Vijaya Nainika Consulting Private Limited"
-            className="h-10 w-auto sm:h-12"
+            className="h-16 w-auto sm:h-20"
           />
         </Link>
       </Container>
@@ -94,10 +94,10 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="tel:+914048901234"
+                href="tel:+918008001803"
                 className="transition hover:text-brand-primary dark:hover:text-brand-cyan"
               >
-                +91 40 4890 1234
+                +91 8008001803
               </a>
             </li>
           </ul>

@@ -25,8 +25,8 @@ const contactCards = [
   },
   {
     label: "Phone Number",
-    value: "+91 40 4890 1234",
-    href: "tel:+914048901234"
+    value: "+91 8008001803",
+    href: "tel:+918008001803"
   }
 ];
 
