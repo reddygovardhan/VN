@@ -7,9 +7,11 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          primary: "#0B3CFF",
-          cyan: "#00D4FF",
-          purple: "#6C5CE7",
+          primary: "#122D51",
+          secondary: "#2B939B",
+          green: "#209A65",
+          cyan: "#2B939B",
+          purple: "#209A65",
           darkBg: "#0A0F1C",
           darkCard: "#111827",
           lightBg: "#F8FAFF"

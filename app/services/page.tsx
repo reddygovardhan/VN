@@ -118,7 +118,7 @@ export default async function ServicesPage() {
                   <ul className="mt-6 space-y-2.5 border-t border-slate-100 pt-5 text-sm text-slate-600 dark:border-slate-800 dark:text-slate-300">
                     {detail.highlights.map((point) => (
                       <li key={point} className="flex items-start gap-2.5">
-                        <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand-primary dark:bg-brand-cyan" />
+                        <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand-green" />
                         <span>{point}</span>
                       </li>
                     ))}

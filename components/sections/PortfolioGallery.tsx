@@ -23,7 +23,7 @@ export default function PortfolioGallery({ projects }: { projects: Project[] }) 
               onClick={() => setSelected(cat)}
               className={`rounded-2xl px-5 py-2.5 text-sm font-semibold transition ${
                 active
-                  ? "bg-brand-primary text-white dark:bg-brand-cyan dark:text-slate-950"
+                  ? "bg-brand-primary text-white dark:bg-brand-secondary dark:text-white"
                   : "border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-brand-darkCard dark:text-slate-200 dark:hover:bg-slate-800"
               }`}
             >
@@ -40,7 +40,7 @@ export default function PortfolioGallery({ projects }: { projects: Project[] }) 
             className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl dark:border-slate-700 dark:bg-brand-darkCard"
           >
             <div
-              className="h-48 bg-cover bg-center bg-[linear-gradient(125deg,#0B3CFF66,#6C5CE766,#00D4FF66)]"
+              className="h-48 bg-cover bg-center bg-[linear-gradient(125deg,#122D5166,#2B939B66,#209A6566)]"
               style={
                 item.imageUrl ? { backgroundImage: `url(${item.imageUrl})` } : undefined
               }

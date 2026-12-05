@@ -148,7 +148,7 @@ export default function ContactForm() {
 
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-2xl bg-brand-primary px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 dark:bg-brand-cyan dark:text-slate-950 dark:hover:bg-cyan-300"
+          className="inline-flex items-center justify-center rounded-2xl bg-brand-primary px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-secondary dark:bg-brand-secondary dark:text-white dark:hover:bg-brand-green"
         >
           Send Message
         </button>

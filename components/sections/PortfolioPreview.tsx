@@ -13,7 +13,7 @@ export default function PortfolioPreview({ projects }: { projects: Project[] }) 
               className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-brand-darkCard"
             >
               <div
-                className="h-48 bg-cover bg-center bg-[linear-gradient(125deg,#0B3CFF66,#6C5CE766,#00D4FF66)]"
+                className="h-48 bg-cover bg-center bg-[linear-gradient(125deg,#122D5166,#2B939B66,#209A6566)]"
                 style={item.imageUrl ? { backgroundImage: `url(${item.imageUrl})` } : undefined}
               />
               <div className="p-6">

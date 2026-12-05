@@ -86,7 +86,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="rounded-2xl bg-[linear-gradient(120deg,#0B3CFF,#6C5CE7,#00D4FF)] p-8 text-white shadow-lg">
+            <div className="rounded-2xl bg-[linear-gradient(120deg,#122D51,#2B939B,#209A65)] p-8 text-white shadow-lg">
               <h3 className="font-heading text-xl font-semibold">Office Hours</h3>
               <p className="mt-2 text-sm text-white/90">
                 Monday – Friday: 9:30 AM – 6:30 PM IST

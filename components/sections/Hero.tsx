@@ -6,7 +6,7 @@ export default function Hero() {
       id="home"
       className="relative flex min-h-[90vh] items-center overflow-hidden px-6 py-24"
     >
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,#00D4FF22,transparent_40%),radial-gradient(circle_at_bottom_left,#6C5CE722,transparent_40%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,#2B939B22,transparent_40%),radial-gradient(circle_at_bottom_left,#209A6522,transparent_40%)]" />
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 md:grid-cols-2">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-primary dark:text-brand-cyan">

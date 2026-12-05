@@ -75,7 +75,7 @@ export default async function ProjectsPage() {
               className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl dark:border-slate-700 dark:bg-brand-darkCard"
             >
               <div
-                className="h-44 bg-cover bg-center bg-[linear-gradient(125deg,#0B3CFF66,#6C5CE766,#00D4FF66)]"
+                className="h-44 bg-cover bg-center bg-[linear-gradient(125deg,#122D5166,#2B939B66,#209A6566)]"
                 style={
                   project.imageUrl
                     ? { backgroundImage: `url(${project.imageUrl})` }
