@@ -81,12 +81,18 @@ export const fallbackProjects: Project[] = [
 ];
 
 export const fallbackClients: Client[] = [
-  { id: "client-1", name: "Govt Dept A", type: "government" },
-  { id: "client-2", name: "Municipal Board", type: "government" },
-  { id: "client-3", name: "Public Utility", type: "government" },
-  { id: "client-4", name: "Infra Group", type: "corporate" },
-  { id: "client-5", name: "Tech Partner", type: "corporate" },
-  { id: "client-6", name: "Enterprise Client", type: "corporate" }
+  { id: "client-1", name: "Telangana Govt.", type: "government" },
+  { id: "client-2", name: "MCUD, Telangana Govt.", type: "government" },
+  { id: "client-3", name: "ATC's Telangana Govt.", type: "government" },
+  { id: "client-4", name: "TOMCOM", type: "government" },
+  { id: "client-5", name: "Janavaani", type: "corporate" },
+  { id: "client-6", name: "Mediflo", type: "corporate" },
+  { id: "client-7", name: "Swan Mail", type: "corporate" },
+  { id: "client-8", name: "QRBee", type: "corporate" },
+  { id: "client-9", name: "Whatsapp Flow", type: "corporate" },
+  { id: "client-10", name: "News Intel", type: "corporate" },
+  { id: "client-11", name: "Rest Flow", type: "corporate" },
+  { id: "client-12", name: "1Medihub", type: "corporate" }
 ];
 
 export const fallbackTestimonials: Testimonial[] = [

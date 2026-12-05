@@ -13,7 +13,7 @@ export default function ClientsCarousel({ clients }: { clients: Client[] }) {
             {strip.map((client, index) => (
               <div
                 key={`${client.id}-${index}`}
-                className="flex h-16 w-44 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-sm font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                className="flex h-16 min-w-[190px] shrink-0 items-center justify-center whitespace-nowrap rounded-xl bg-slate-100 px-5 text-sm font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
               >
                 {client.name}
               </div>

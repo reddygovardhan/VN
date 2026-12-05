@@ -40,6 +40,78 @@ const additionalProjects = [
     impact: "3.2M+ citizen engagements tracked across channels",
     description:
       "Unified campaign monitoring, regional messaging distribution, and sentiment reporting."
+  },
+  {
+    id: "proj-7",
+    title: "Janavaani",
+    category: "News Portal",
+    status: "Delivered",
+    impact: "Real-time regional and public news publishing",
+    description:
+      "Digital news portal delivering breaking stories, editorial workflows, and multi-category reader engagement."
+  },
+  {
+    id: "proj-8",
+    title: "Mediflo",
+    category: "HMS Application",
+    status: "In Production",
+    impact: "Streamlined patient, billing, and clinical workflows",
+    description:
+      "Comprehensive Hospital Management System covering appointments, EHR, pharmacy, lab, and billing operations."
+  },
+  {
+    id: "proj-9",
+    title: "Swan Mail",
+    category: "Business Email Service",
+    status: "Delivered",
+    impact: "Secure domain email & transactional gateway API",
+    description:
+      "Enterprise business email platform with custom domain mailboxes, contact gateway APIs, and automated replies."
+  },
+  {
+    id: "proj-10",
+    title: "QRBee",
+    category: "QR Generator",
+    status: "Delivered",
+    impact: "Instant dynamic & branded QR creation",
+    description:
+      "Fast QR code generator platform for businesses, events, digital menus, and trackable campaign links."
+  },
+  {
+    id: "proj-11",
+    title: "Whatsapp Flow",
+    category: "WhatsApp Business Cloud API",
+    status: "In Production",
+    impact: "Automated customer engagement at scale",
+    description:
+      "WhatsApp Business Cloud API application enabling interactive message flows, notifications, and CRM triggers."
+  },
+  {
+    id: "proj-12",
+    title: "News Intel",
+    category: "Worldwide News API Platform",
+    status: "Delivered",
+    impact: "Continuous global news aggregation & API delivery",
+    description:
+      "Worldwide news intelligence and updated API platform delivering structured, real-time global feeds."
+  },
+  {
+    id: "proj-13",
+    title: "Rest Flow",
+    category: "Restaurant Billing Application",
+    status: "In Production",
+    impact: "Faster table turnover and GST-ready invoicing",
+    description:
+      "Point-of-sale and restaurant billing application managing dine-in orders, KOT, inventory, and daily reports."
+  },
+  {
+    id: "proj-14",
+    title: "1Medihub",
+    category: "Health Application",
+    status: "Delivered",
+    impact: "Unified digital health access for patients & providers",
+    description:
+      "Integrated health application connecting patients with consultations, diagnostics, and medical records."
   }
 ];
 
@@ -105,7 +177,7 @@ export default async function ProjectsPage() {
 
       <Section className="bg-white/60 dark:bg-slate-950/30">
         <h2 className="font-heading text-3xl md:text-h2">Recent Implementations</h2>
-        <div className="mt-10 grid gap-8 md:grid-cols-3">
+        <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {additionalProjects.map((item) => (
             <article
               key={item.id}
