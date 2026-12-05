@@ -20,12 +20,47 @@ const initialState: FormState = {
 
 export default function ContactForm() {
   const [form, setForm] = useState<FormState>(initialState);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
-    setForm(initialState);
+    setIsSubmitting(true);
+    setSubmitted(false);
+    setError(null);
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(form)
+      });
+
+      const data = (await res.json()) as {
+        success?: boolean;
+        error?: string;
+      };
+
+      if (!res.ok || !data.success) {
+        setError(
+          data.error ??
+            "Unable to send your message right now. Please try again or email contact@vijayanainika.com."
+        );
+        return;
+      }
+
+      setSubmitted(true);
+      setForm(initialState);
+    } catch {
+      setError(
+        "Network error while sending your message. Please check your connection and try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -40,11 +75,20 @@ export default function ContactForm() {
           role="status"
           className="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-800 dark:border-emerald-800/60 dark:bg-emerald-950/40 dark:text-emerald-200"
         >
-          Thank you for reaching out! Your message has been received. You can also email us directly at{" "}
+          Thank you for reaching out! Your message has been sent and a confirmation email has been delivered to your inbox. You can also reach us directly at{" "}
           <a href="mailto:contact@vijayanainika.com" className="font-semibold underline">
             contact@vijayanainika.com
           </a>
           .
+        </div>
+      )}
+
+      {error && (
+        <div
+          role="alert"
+          className="mt-6 rounded-2xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-800 dark:border-rose-800/60 dark:bg-rose-950/40 dark:text-rose-200"
+        >
+          {error}
         </div>
       )}
 
@@ -148,9 +192,10 @@ export default function ContactForm() {
 
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-2xl bg-brand-primary px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-secondary dark:bg-brand-secondary dark:text-white dark:hover:bg-brand-green"
+          disabled={isSubmitting}
+          className="inline-flex items-center justify-center rounded-2xl bg-brand-primary px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-secondary disabled:cursor-not-allowed disabled:opacity-60 dark:bg-brand-secondary dark:text-white dark:hover:bg-brand-green"
         >
-          Send Message
+          {isSubmitting ? "Sending..." : "Send Message"}
         </button>
       </form>
     </div>
